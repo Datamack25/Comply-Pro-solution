@@ -1,5 +1,5 @@
 """
-CWP – Compliance Watch Platform · point d'entrée Streamlit.
+CRP – Compliance & Risk Perspectives · point d'entrée Streamlit.
 
     streamlit run app.py
 
@@ -61,7 +61,7 @@ with st.sidebar:
         news.fetch_all.clear()
         st.session_state["_archive_news"] = True
         st.rerun()
-    st.markdown(f"<div class='cwp-legal' style='margin-top:1rem'>{config.COPYRIGHT}</div>", unsafe_allow_html=True)
+    st.markdown(f"<div class='-legal' style='margin-top:1rem'>{config.COPYRIGHT}</div>", unsafe_allow_html=True)
 
 # ---------- Contexte commun ----------
 items = news.fetch_all()
