@@ -34,13 +34,13 @@ def ref_path(name: str) -> str:
 # --------------------------------------------------------------------------- #
 # Identité de la plateforme
 # --------------------------------------------------------------------------- #
-APP_NAME = "Compliance Watch Platform"
-APP_SHORT = "CWP"
+APP_NAME = "Compliance & Risk Perspectives"
+APP_SHORT = "CRP"
 PLATFORM = f"{APP_SHORT} – {APP_NAME}"
-OWNER = "Mackenson Cineus"
+OWNER = ""   # volontairement vide (conservé pour ne pas casser d'éventuels imports ailleurs)
 YEAR = datetime.now().year
 
-COPYRIGHT = f"© {YEAR} {OWNER} — {APP_NAME}"
+COPYRIGHT = f"© {YEAR} {APP_SHORT} — {APP_NAME}"
 DISCLAIMER = ("Outil d'aide à la veille fourni à titre informatif. Il ne constitue pas un conseil juridique "
               "ou réglementaire. Vérifiez toute information auprès des sources officielles avant toute décision.")
 # Version courte pour les pieds de page étroits (exports PNG, en-têtes de colonnes…)
